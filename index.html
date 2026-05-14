@@ -3,9 +3,130 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>portfolio - Mohammad Habib</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <h1>mohammad</h1>
+    <div class="grid-container">
+    <header>
+        <div class="header-logo">
+        <img class="logo" src="images/logo-portfolio.png" alt="logo">
+        <p class="name">Mohammad Habib</p>
+        </div>
+        <nav>
+            <a href = "index.html">Home</a>
+            <a href = "#mijn-projecten">Mijn projecten</a>
+            <a href = "#fotografie">Fotografie</a>
+            <a href = "#over-mij">Over mij</a>
+            <a href = "#contact">Contact</a>
+        </nav>
+    </header>
+    <section id ="home">
+        <img class="img-home" src="images/logo-portfolio.png" alt="logo">
+        <h1>Frontend Developer & Fotograaf</h1>
+        <p class="text">Ik ben Mohammad Habib, een student SoftwareDevelopment. Ik hou van programmeren en van fotografie, In dit project <br><br>maak ik een portfolio website waar ik mijn code en mijn foto's laat zien.</p>
+    </section>
+    <hr class="hr1">
+    <section id="mijn-projecten">
+        <h2>Mijn projecten</h2>
+        <p class="text">In dit gedeelte laat ik mijn programmeerwerk zien. Dit zijn websites die ik zelf heb gebouwd <br><br> ik foucus op een strak design en goede code.</p>
+        <div class="projecten-container">
+             <a href="dama/index.html">
+            <img src="images/dammen-1.jpeg" alt="dammen-project">
+        </a>
+        <a href="project2">
+            <img src="images/quiz-portfolio.webp" alt="quiz-project">
+        </a>
+        </div>
+    
+    </section>
+    <hr class="hr2">
+    <section id="fotografie" style="background-image: url('images/WhatsApp Image 2026-01-27 at 4.20.58 PM.jpeg');">
+        <div class="blur-overlay">
+            <div class="content-layer">
+        <h2>Fotografie</h2>
+        <p class="text">Naast programmeren maak ik ook creatieve foto's .ik vind het leuk om de natuur te fotograferen, ook maak ik foto's met vreemde en bijzondere ideeen.hieronder zie je mijn beste werk als photogrpher : </p>
+        <p class="text-foto">voorbelden over portret</p>
+        <div class="foto-container1">
+            <img src="images/WhatsApp Image 2026-01-27 at 2.39.40 PM.jpeg" alt="foto5">
+            <img src="images/WhatsApp Image 2026-01-27 at 2.38.43 PM.jpeg" alt="foto3">
+            <img src="images/WhatsApp Image 2026-01-27 at 2.42.53 PM.jpeg" alt="foto7">
+            <img src="images/WhatsApp Image 2026-01-27 at 2.37.35 PM.jpeg" alt="foto2">
+            <img src="images/WhatsApp Image 2026-01-27 at 2.42.00 PM.jpeg" alt="foto6">
+        </div>
+        <p class="text-foto">voorbelden over landschap</p>
+        <div class="foto-container2">
+            <img src="images/WhatsApp Image 2026-01-27 at 2.39.08 PM.jpeg" alt="foto4">
+            <img src="images/WhatsApp Image 2026-01-27 at 2.02.30 PM.jpeg" alt="foto1">
+            <img src="images/WhatsApp Image 2026-01-27 at 4.22.12 PM.jpeg" alt="foto8">
+            <img src="images/WhatsApp Image 2026-01-27 at 4.24.16 PM.jpeg" alt="foto9">
+        </div>
+            </div>
+        </div>
+    </section>
+    <hr class="hr3">
+    <section id="over-mij">
+        <h2>Over mij</h2>
+        <p class="text">Ik ben Mohammad Habib, een student Software development uit Nederland. Ik heb een passie <br><br> voor het bouwen van moderne websites</p>
+        <div class="over-mij-cards">
+            <div class="over-mij-fotograaf cards-glass" style="background-image: url('images/لقطة شاشة 2026-01-27 183237.png')">
+              <div class="card-content">
+                <h3>Fotograaf</h3>
+                <h4>Tools</h4>
+                <ul>
+                    <li>Adobe Lightroom</li>
+                    <li>Adobe Photoshop</li>
+                </ul>
+              </div>
+            </div>
+            <div class="over-mij-developer cards-glass" style="background-image: url('images/لقطة شاشة 2026-01-27 183252.png');">
+                <div class="card-content">
+                <h3>Frontend Developer</h3>
+                <h4>Programmeertalen</h4>
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                </ul>
+                <h4>Dev Tools</h4>
+                <ul>
+                    <li>Visual Studio Code</li>
+                    <li>GitHub</li>
+                </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <hr class="hr4">
+    <section id="contact">
+        <h2>Contact</h2>
+        <div class="contact-wrap">
+      <div class="contact-form">
+        <form>
+        <label for="naam">Naam:</label>
+        <input type="text" id="naam" name="naam" placeholder="Jouw naam">
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="jouw@email.nl" required>
+        <label for="bericht">Bericht:</label>
+        <textarea id="bericht" name="bericht" placeholder="Jouw bericht"></textarea>
+        <input class="knop" type="submit" value="Verstuur">
+        </form>
+      </div> 
+      <div class="social-media">
+      <div class="logo-contact">
+          <img src="images/logo-portfolio.png" alt="logo">
+        </div>
+        <div class="links">
+        </div>
+        <a class="social-links" href="https://www.instagram.com/mohammad_habib_photo/">Instagram</a>
+        <a class="social-links" href="https://www.facebook.com/mohammad.habib.2b4b98221/">Facebook</a>
+        <a class="social-links" href="https://t.me/mohammad_habib_photo">Telegram</a>
+        </div>
+    </div>
+    </section>
+    <footer>
+        <p>&copy; 2024 Mohammad Habib - Portfolio</p>
+    </footer>
+    </div>
 </body>
 </html>
